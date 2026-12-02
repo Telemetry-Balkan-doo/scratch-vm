@@ -32,13 +32,15 @@ To install as a dependency for your own application:
 ```bash
 npm install scratch-vm
 ```
-To develop this fork, start the Ubuntu 24.04 Docker environment from the ORB
-development workspace. Edit the sources under `projects/scratch-vm`.
+To develop this fork, use Ubuntu 24.04, Node.js 22.15.0 and pnpm 10.34.9.
+The ORB development workspace supports native Ubuntu and Docker Compose.
+Edit the sources under `projects/scratch-vm`.
 
 ## Running the Development Server
 
-After the workspace dependencies are installed, run the playground inside
-its Docker environment from the workspace root:
+After installing the workspace dependencies and building Scratch Blocks, run
+`pnpm --dir projects/scratch-vm start` on Ubuntu from the workspace root.
+The equivalent Docker Compose command publishes the playground on port 8073.
 
 ```bash
 docker compose run --rm --no-deps -p 127.0.0.1:8073:8073 dev \

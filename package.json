@@ -27,12 +27,12 @@
     "lint": "eslint . && format-message lint src/**/*.js",
     "prepare": "husky install",
     "prepublish": "in-publish && npm run build || not-in-publish",
-    "start": "node scripts/require-development-container.cjs && webpack serve",
+    "start": "node scripts/require-development-environment.cjs && webpack serve",
     "tap": "tap ./test/{unit,integration}/*.js",
     "tap:unit": "tap ./test/unit/*.js",
     "tap:integration": "tap ./test/integration/*.js",
     "test": "npm run lint && npm run tap",
-    "watch": "node scripts/require-development-container.cjs && webpack --progress --watch",
+    "watch": "node scripts/require-development-environment.cjs && webpack --progress --watch",
     "version": "json -f package.json -I -e \"this.repository.sha = '$(git log -n1 --pretty=format:%H)'\""
   },
   "config": {
