@@ -1,4 +1,30 @@
-# Repository rules
+# Scratch VM repository rules
+
+## Source layout
+
+- Scratch VM runs Scratch programs and maintains project state.
+  `src/virtual-machine.js` exposes the VM API and handles events from the
+  editor. Execution lives in `src/engine/`, built-in block implementations
+  in `src/blocks/`, extensions in `src/extensions/` and project format
+  handling in `src/serialization/`.
+- Preserve the public VM API, event payloads and project format compatibility.
+  Keep the Node.js and browser targets in the Webpack 5 build. Edit sources
+  and regenerate `dist/` through the build when needed.
+
+## Development and checks
+
+- In the ORB development workspace, use its pinned Node.js and pnpm versions
+  and shared `pnpm-lock.yaml`. The workspace root owns dependency resolution,
+  links Scratch Blocks locally and provides `pnpm build:vm`.
+- `pnpm run lint` checks JavaScript and message definitions. Tap suites live
+  under `test/unit/` and `test/integration/`. Run tests and builds only with
+  explicit permission for the current task.
+
+## Humanizer
+
+- Read `.agents/skills/humanizer/SKILL.md` before editing documentation,
+  comments or user-facing text. Preserve message IDs, placeholders, technical
+  terms and commands.
 
 ## Graphify
 
