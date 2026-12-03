@@ -20,3 +20,9 @@ npm-*
 
 # Localization
 /translations
+
+# Graphify local state
+/graphify-out/*
+!/graphify-out/.graphify_build.json
+!/graphify-out/graph.json
+/tmp/graphify-*/
