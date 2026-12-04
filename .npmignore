@@ -17,3 +17,9 @@
 
 # Exclude already built packages from testing with npm pack
 /scratch-vm-*.{tar,tgz}
+
+# Local Graphify tooling and output
+/.agents/skills/graphify/
+/graphify-out/
+/scripts/graphify-maintenance.cjs
+/tmp/graphify-*/
