@@ -12,7 +12,6 @@ concurrency:
 
 permissions:
   contents: write # publish a GitHub release
-  pages: write # deploy to GitHub Pages
   issues: write # comment on released issues
   pull-requests: write # comment on released pull requests
 
@@ -41,12 +40,6 @@ jobs:
           mkdir -p ./test/results
       - run: npm test
       - run: npm run build
-      - name: Deploy to GH Pages
-        uses: peaceiris/actions-gh-pages@373f7f263a76c20808c831209c920827a82a2847 # v3
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: playground
-          full_commit_message: "Build for ${{ github.sha }} ${{ github.event.head_commit.message }}"
       - name: semantic-release
         env:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

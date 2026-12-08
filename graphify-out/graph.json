@@ -29800,16 +29800,6 @@
       "source": "github_workflows_ci_cd_permissions",
       "source_file": ".github/workflows/ci-cd.yml",
       "source_location": "L1",
-      "target": "github_workflows_ci_cd_permissions_pages",
-      "weight": 1
-    },
-    {
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "relation": "contains",
-      "source": "github_workflows_ci_cd_permissions",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1",
       "target": "github_workflows_ci_cd_permissions_pull_requests",
       "weight": 1
     },
@@ -29850,37 +29840,7 @@
       "source": "github_workflows_ci_cd_steps_with",
       "source_file": ".github/workflows/ci-cd.yml",
       "source_location": "L1",
-      "target": "github_workflows_ci_cd_with_full_commit_message",
-      "weight": 1
-    },
-    {
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "relation": "contains",
-      "source": "github_workflows_ci_cd_steps_with",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1",
-      "target": "github_workflows_ci_cd_with_github_token",
-      "weight": 1
-    },
-    {
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "relation": "contains",
-      "source": "github_workflows_ci_cd_steps_with",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1",
       "target": "github_workflows_ci_cd_with_node_version",
-      "weight": 1
-    },
-    {
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "relation": "contains",
-      "source": "github_workflows_ci_cd_steps_with",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1",
-      "target": "github_workflows_ci_cd_with_publish_dir",
       "weight": 1
     },
     {
@@ -108287,14 +108247,6 @@
     {
       "_origin": "ast",
       "file_type": "code",
-      "id": "github_workflows_ci_cd_permissions_pages",
-      "label": "pages",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1"
-    },
-    {
-      "_origin": "ast",
-      "file_type": "code",
       "id": "github_workflows_ci_cd_permissions_pull_requests",
       "label": "pull-requests",
       "source_file": ".github/workflows/ci-cd.yml",
@@ -108399,32 +108351,8 @@
     {
       "_origin": "ast",
       "file_type": "code",
-      "id": "github_workflows_ci_cd_with_full_commit_message",
-      "label": "full_commit_message",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1"
-    },
-    {
-      "_origin": "ast",
-      "file_type": "code",
-      "id": "github_workflows_ci_cd_with_github_token",
-      "label": "github_token",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1"
-    },
-    {
-      "_origin": "ast",
-      "file_type": "code",
       "id": "github_workflows_ci_cd_with_node_version",
       "label": "node-version",
-      "source_file": ".github/workflows/ci-cd.yml",
-      "source_location": "L1"
-    },
-    {
-      "_origin": "ast",
-      "file_type": "code",
-      "id": "github_workflows_ci_cd_with_publish_dir",
-      "label": "publish_dir",
       "source_file": ".github/workflows/ci-cd.yml",
       "source_location": "L1"
     },
